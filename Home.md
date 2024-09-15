@@ -15,3 +15,5 @@ Execute **help** to get to know with the commands:
 shell:> help
 ```
 #### Initialization Commands
+
+- [pulse init](https://github.com/SkerdjanG/http-pulse/wiki/Initialization-Commands#pulse-init)
